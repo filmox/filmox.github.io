@@ -8,7 +8,7 @@
 
 ## O que tem no site
 
-- **Portfólio:** 20 trabalhos, que abrem dentro das polaroids.
+- **Portfólio:** 22 trabalhos, que tocam sem sair do site.
 - **Serviços, equipe e processo:** o que a Filmox faz e como trabalha.
 - **Briefing online:** o cliente conta o projeto e envia as respostas pelo WhatsApp.
 
